@@ -82,6 +82,10 @@ A business application requests an AI-assisted service response. The gateway res
 | [Architecture & contracts](docs/architecture.md) | Modular responsibilities, model integration and conversation lifecycle. |
 | [Patterns & design decisions](docs/design-decisions.md) | Routing, resilience, security, asynchronous delivery and trade-offs. |
 
+## Related portfolio studies
+
+[Browse the engineering knowledge base and related architecture studies](https://github.com/dperezm92/agentic-engineering-knowledge-base).
+
 ---
 
 *Software Engineering · Applied AI · Integration Architecture · Distributed Systems*
